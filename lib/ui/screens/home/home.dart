@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:islami_app/ui/screens/home/tabs/ahadeth/ahadeth_tab.dart';
 import 'package:islami_app/ui/screens/home/tabs/quran/quran_tab.dart';
-import 'package:islami_app/ui/screens/home/tabs/radio/radio_tab.dart';
 import 'package:islami_app/ui/screens/home/tabs/sebha/sebha_tab.dart';
-import 'package:islami_app/ui/screens/home/tabs/times/times_tab.dart';
+
 
 import '../../utils/app_assets.dart';
 import '../../utils/app_colors.dart';
@@ -20,8 +19,6 @@ class _HomeScreenState extends State<HomeScreen> {
     QuranTab(),
     AhadethTab(),
     SebhaTab(),
-    RadioTab(),
-    TimesTab(),
   ];
   @override
   Widget build(BuildContext context) {
@@ -55,13 +52,6 @@ class _HomeScreenState extends State<HomeScreen> {
                 icon:
                     buildNavigationIcon(AppAssets.icSebha, selectedIndex == 2),
                 label: 'Sebha'),
-            BottomNavigationBarItem(
-                icon:
-                    buildNavigationIcon(AppAssets.icRadio, selectedIndex == 3),
-                label: 'Radio'),
-            BottomNavigationBarItem(
-                icon: buildNavigationIcon(AppAssets.icTime, selectedIndex == 4),
-                label: 'Times'),
           ]);
 
   Widget buildNavigationIcon(String path, bool selected) => Container(
